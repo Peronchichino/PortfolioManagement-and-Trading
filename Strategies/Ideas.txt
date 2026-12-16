@@ -102,7 +102,10 @@ Correlation between metals nad metal stocks:
 - maybe there is some arbitrage or correlation between
 - pair trade possible?
 - problem: most metals and rare earths are OTC
-
+---------
+Backtest:
+- because grand majority are traded OTC it wont work
+- too dependent on news and politics, not reliable
 
 ============================================
 Mean Reversion: Multi-sector + Multi-Market:
@@ -265,6 +268,78 @@ The Turtle Trader:
     - pyramiding
     - or 2% per trade on high-water mark
 - 
+
+============================
+VWAP 3rd standard deviation:
+============================
+- VWAP 3rd standard deviation
+- sell higher deviation level
+- buy lower deviation level
+- large stoploss, 1 to 0.5
+- target is main VWAP
+
+=============================
+Options flow and net premium:
+=============================
+- momentum play only supported by cross asset net premium flow
+- which side is in control
+
+==========================================
+Statistical arbitrage: residual reversion:
+==========================================
+- ES and NQ arbitrage
+- 10 year treas futures
+- way too complicated, need more info here
+
+=========================
+NQ internal bar strength:
+=========================
+- 15:55 new york: where is price in todays range, 0 = low, 1 = high
+- below 0.10 buy
+- sell at a later 15:55 check above 0.5
+- no stop, no target
+
+==========================
+Turnaround tuesday DAX 40:
+==========================
+- monday, from 9:05 server time: buy the first time price is under 40 day average
+- sell tuesday at 22:55
+- no stop, no target
+- expected win rate is 64%
+
+============================
+ATR candle breakout on gold:
+============================
+- a 1-hour candle 2.5x the 200-bar ATR that closes in the outer 25% of its range
+- enter in its direction
+- stop 0.5%, target 3.5%
+
+========================
+Range breakout: USD/JPY:
+========================
+- range 3:00 to 6:00 server time
+- buy stop at the high, sell stop at the low; the first fill cancels the other
+- stop on the other side of the range
+- out at 18:00
+
+=======================
+GPB/USD: 30 min candle:
+=======================
+- when momentum drops below 0 -> sell
+- TP and SL are same range
+
+==================
+Bollinger Squeeze:
+==================
+- wait for a squeeze
+    - bands pinch tighter than usual and stay that way for a run of candles, per system settings
+- watch for candle that closes outside of bands
+- close above upper band: buy
+- close below lower band: sell
+- if trade doesnt close in specified system time limit: close it manually, dont wait for TP or SL to hit
+- one position at a time
+
+
 
 ===============
 Backtest ideas:
